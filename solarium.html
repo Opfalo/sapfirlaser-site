@@ -519,6 +519,7 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
         <a href="#lying">Легнали солариуми</a>
         <a href="#face">Солариуми за лице</a>
         <a href="#collagen">Колаген и тен</a>
+
         <a href="#mysun">Соларна козметика MySun</a>
       </div>
     </div>
@@ -527,7 +528,7 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
     <div id="standing" class="sol-cat-block">
       <div class="sol-cat-grid">
         <div class="sol-cat-img">
-          <img src="https://sapfir.bg" alt="Изправени солариуми Sportarredo">
+<img data-file="solarium-verticale.jpg" alt="Изправени солариуми Sportarredo">
         </div>
         <div class="sol-cat-info">
           <span class="sol-badge">Sportarredo България</span>
@@ -548,7 +549,7 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
     <div id="lying" class="sol-cat-block">
       <div class="sol-cat-grid">
         <div class="sol-cat-img">
-          <img src="https://sapfir.bg" alt="Легнали солариуми Sportarredo">
+<img data-file="solarium-orizzontale.jpg" alt="Легнали солариуми Sportarredo">
         </div>
         <div class="sol-cat-info">
           <span class="sol-badge">Италиански дизайн и комфорт</span>
@@ -569,7 +570,8 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
     <div id="face" class="sol-cat-block">
       <div class="sol-cat-grid">
         <div class="sol-cat-img">
-          <img src="https://sapfir.bg" alt="Солариуми за лице">
+<img data-file="solarium-facciale.jpg" alt="Солариуми за лице Sportarredo">
+
         </div>
         <div class="sol-cat-info">
           <span class="sol-badge">Специализирани апарати</span>
@@ -590,7 +592,8 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
     <div id="collagen" class="sol-cat-block">
       <div class="sol-cat-grid">
         <div class="sol-cat-img">
-          <img src="https://sapfir.bg" alt="Колаген и тен">
+<img data-file="solarium-collagene.jpg" alt="Колагенови солариуми Sportarredo">
+
         </div>
         <div class="sol-cat-info">
           <span class="sol-badge">Хибридна технология</span>
@@ -611,7 +614,8 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
     <div id="mysun" class="sol-cat-block">
       <div class="sol-cat-grid">
         <div class="sol-cat-img">
-          <img src="https://sapfir.bg" alt="Соларна козметика MySun">
+<img data-file="mysun.png" alt="Соларна козметика MySun">
+
         </div>
         <div class="sol-cat-info">
           <span class="sol-badge">Професионална козметика</span>
@@ -630,6 +634,11 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
   </div>
 </div><!-- **Main - End** -->
 
+<script>
+  document.querySelectorAll('img[data-file]').forEach(function(img) {
+    img.src = 'https://sapfir.' + 'bg/source_files/' + img.getAttribute('data-file');
+  });
+</script>
     		            
  
      
