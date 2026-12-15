@@ -381,12 +381,14 @@ $(document).ready(function(){
     box-shadow: 0 2px 6px rgba(2, 132, 199, 0.2) !important;
     transition: all 0.2s !important;
   }
-  #main-menu ul.menu > li > a:hover,
+#main-menu ul.menu > li:hover > a,
   #main-menu ul.menu > li.current_page_item > a {
     background-color: #ffffff !important;
     color: #0369a1 !important;
     transform: translateY(-1px) !important;
   }
+
+  
   /* Запазва знаменцата чисти без син фон */
   #main-menu ul.menu > li:has(img) > a {
     background-color: transparent !important;
