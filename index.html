@@ -413,6 +413,20 @@ $(document).ready(function(){
     pointer-events: none !important;
   }
 </style>
+<style>
+  #bbar-wrapper { padding: 12px 0 !important; min-height: 52px !important; }
+  .sapfir-top-brand, #bbar-wrapper .dt-sc-one-half.first p, #bbar-wrapper .dt-sc-one-half.first {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-size: 24px !important; font-weight: 800 !important; letter-spacing: 2px !important;
+    text-transform: uppercase !important; color: #38bdf8 !important; margin: 0 !important; line-height: 1.2 !important;
+  }
+  .sapfir-fb-top {
+    display: inline-flex !important; align-items: center !important; gap: 6px !important;
+    margin-left: 18px !important; padding: 5px 14px !important; background-color: #1877f2 !important;
+    color: #ffffff !important; border-radius: 50px !important; font-size: 13px !important; font-weight: 700 !important; text-decoration: none !important;
+  }
+  .sapfir-fb-top:hover { background-color: #38bdf8 !important; color: #0f172a !important; }
+</style>
 
 <style>
   a.dt-menu-expand, .dt-menu-expand {
@@ -423,6 +437,7 @@ $(document).ready(function(){
     pointer-events: none !important;
   }
 </style>
+
 </head>
 
 <body id="top">
@@ -435,11 +450,18 @@ $(document).ready(function(){
 <div id="bbar-wrapper" class="type1">
 <div id="bbar-body">
 <div class="container">
+<div class="column dt-sc-one-half first">
+  <p class="sapfir-top-brand">САПФИР ЛАЗЕР БЪЛГАРИЯ</p>
+</div>
 
 
 <div class="column dt-sc-one-half alignright">
   
-<span class="fa fa-envelope"> </span> <a title="" href="mailto:office@sapfirlaser.com"> office@sapfirlaser.com</a>  					</div>
+<span class="fa fa-envelope"> </span> <a title="" href="mailto:office@sapfirlaser.com"> office@sapfirlaser.com</a>
+<a href="https://www.facebook.com/sapfirebg" target="_blank" rel="noopener noreferrer" title="Facebook" class="sapfir-fb-top">
+  <span class="fa fa-facebook"></span> Facebook
+</a>
+  					
             </div>
         </div>
         <span class="bbar-divider"></span>
