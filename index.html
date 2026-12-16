@@ -441,6 +441,38 @@ $(document).ready(function(){
   #primary-menu { float: right !important; margin-top: 12px !important; }
   #logo { position: relative !important; z-index: 10 !important; }
 </style>
+<style>
+  .sapfir-brand-box {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    text-decoration: none !important;
+  }
+  .sapfir-mini-logo {
+    height: 36px !important;
+    width: auto !important;
+    background: #ffffff !important;
+    padding: 3px 8px !important;
+    border-radius: 8px !important;
+  }
+  #logo {
+    display: none !important;
+  }
+  #header {
+    min-height: auto !important;
+    padding: 8px 0 !important;
+  }
+  #primary-menu {
+    float: none !important;
+    width: 100% !important;
+    margin-top: 0 !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+  #main-menu {
+    margin: 0 auto !important;
+  }
+</style>
 
 </head>
 
@@ -455,8 +487,12 @@ $(document).ready(function(){
 <div id="bbar-body">
 <div class="container">
 <div class="column dt-sc-one-half first">
-  <p class="sapfir-top-brand">САПФИР ЛАЗЕР БЪЛГАРИЯ</p>
+  <a href="index.html" class="sapfir-brand-box">
+    <img src="source_files/logo_sapphire.png" alt="Сапфир Лазер България" class="sapfir-mini-logo">
+    <span class="sapfir-top-brand">САПФИР ЛАЗЕР БЪЛГАРИЯ</span>
+  </a>
 </div>
+
 
 
 <div class="column dt-sc-one-half alignright">
