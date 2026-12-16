@@ -29,7 +29,7 @@
 
     <meta name="description" content="Сапфир Лазер България. Диоден лазерен епелиатор, за всякакъв вид кожа" />
     
-  <meta name="keywords" content="Сапфир, Лазер, България, sapphire, saphire laser, диоден епилатор, лазерен епилатор, премахване на окосмяване, епилатор, епилация, лазерна епилация, лазерен епилатор, Sapphire LS-1200, професионален, надежден епилатор, Depil-Ice Охлаждане, профисионална техника, козметичен салон, козметика, козметичен продукт, жени, мъже, премахване на косми, безболезен епилатор, мобилен епилатор, високо качество" />
+  <meta name="keywords" content="Сапфир, Лазер, България, ÓPPHALO, saphire laser, диоден епилатор, лазерен епилатор, премахване на окосмяване, епилатор, епилация, лазерна епилация, лазерен епилатор, ÓPPHALO LS-1200, професионален, надежден епилатор, Depil-Ice Охлаждане, профисионална техника, козметичен салон, козметика, козметичен продукт, жени, мъже, премахване на косми, безболезен епилатор, мобилен епилатор, високо качество" />
   <meta property='og:site_name' content='www.sapfirlaser.com' />
 <meta property='og:title' content='Сапфир Лазер България' />
 <meta property='og:description' content='Сапфир Лазер България. Диоден лазерен епелиатор, за всякакъв вид кожа' />
@@ -365,7 +365,105 @@ $(document).ready(function(){
 	
 </style>
 
+<style>
+  /* Светлосини бутони в главното меню на един ред */
+  #main-menu ul.menu { display: flex !important; align-items: center !important; gap: 6px !important; flex-wrap: nowrap !important; }
+  #main-menu ul.menu > li > a {
+    background-color: #e0f2fe !important; color: #0284c7 !important; font-size: 11.5px !important; font-weight: 800 !important;
+    border-radius: 50px !important; padding: 7px 12px !important; line-height: 1.3 !important; white-space: nowrap !important;
+    display: inline-block !important; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.2) !important; transition: all 0.2s !important;
+  }
+  #main-menu ul.menu > li:hover > a, #main-menu ul.menu > li > a:hover, #main-menu ul.menu > li.current_page_item > a {
+    background-color: #ffffff !important; color: #0369a1 !important; transform: translateY(-1px) !important;
+  }
+  #main-menu ul.menu > li:has(img) > a { background-color: transparent !important; box-shadow: none !important; padding: 4px !important; }
+  a.dt-menu-expand, .dt-menu-expand { display: none !important; width: 0 !important; height: 0 !important; opacity: 0 !important; pointer-events: none !important; }
+
+  /* Горна лента, малко лого, Facebook и качени бутони */
+  #bbar-wrapper { padding: 12px 0 !important; min-height: 52px !important; }
+  .sapfir-brand-box { display: inline-flex !important; align-items: center !important; gap: 12px !important; text-decoration: none !important; }
+  .sapfir-mini-logo { height: 36px !important; width: auto !important; background: #ffffff !important; padding: 3px 8px !important; border-radius: 8px !important; }
+  .sapfir-top-brand, #bbar-wrapper .dt-sc-one-half.first p, #bbar-wrapper .dt-sc-one-half.first {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-size: 24px !important; font-weight: 800 !important; letter-spacing: 2px !important;
+    text-transform: uppercase !important; color: #38bdf8 !important; margin: 0 !important; line-height: 1.2 !important;
+  }
+  .sapfir-fb-top {
+    display: inline-flex !important; align-items: center !important; gap: 6px !important;
+    margin-left: 18px !important; padding: 5px 14px !important; background-color: #1877f2 !important;
+    color: #ffffff !important; border-radius: 50px !important; font-size: 13px !important; font-weight: 700 !important; text-decoration: none !important;
+  }
+  .sapfir-fb-top:hover { background-color: #38bdf8 !important; color: #0f172a !important; }
+  #logo { display: none !important; }
+  #header { min-height: auto !important; padding: 8px 0 !important; }
+  #primary-menu { float: none !important; width: 100% !important; margin-top: 0 !important; display: flex !important; justify-content: center !important; }
+  #main-menu { margin: 0 auto !important; }
+
+  /* Светъл бяло-син футър */
+  footer, #footer, .footer, footer .footer-widgets-wrapper, #footer .footer-widgets-wrapper {
+    background: #f8fafc !important; background-color: #f8fafc !important; background-image: none !important;
+    color: #1e293b !important; border-top: 2px solid #bae6fd !important;
+  }
+  footer::before, #footer::before, .footer::before, footer::after, #footer::after, .footer::after {
+    background: transparent !important; background-color: transparent !important; display: none !important;
+  }
+  footer p, footer span, footer a, footer li, footer h3, footer h4, footer div,
+  #footer p, #footer span, #footer a, #footer li, #footer h3, #footer h4, #footer div { color: #1e293b !important; }
+  footer a:hover, #footer a:hover { color: #0284c7 !important; }
+  footer img[src*="logo"], #footer img[src*="logo"] { background-color: #0f172a !important; padding: 10px 18px !important; border-radius: 14px !important; }
+  footer .copyright, #footer .copyright, .copyright { background: #e0f2fe !important; background-color: #e0f2fe !important; color: #0f172a !important; border-top: 1px solid #bae6fd !important; }
+</style>
+<style>
+  /* Светлосини бутони в главното меню на един ред */
+  #main-menu ul.menu { display: flex !important; align-items: center !important; gap: 6px !important; flex-wrap: nowrap !important; }
+  #main-menu ul.menu > li > a {
+    background-color: #e0f2fe !important; color: #0284c7 !important; font-size: 11.5px !important; font-weight: 800 !important;
+    border-radius: 50px !important; padding: 7px 12px !important; line-height: 1.3 !important; white-space: nowrap !important;
+    display: inline-block !important; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.2) !important; transition: all 0.2s !important;
+  }
+  #main-menu ul.menu > li:hover > a, #main-menu ul.menu > li > a:hover, #main-menu ul.menu > li.current_page_item > a {
+    background-color: #ffffff !important; color: #0369a1 !important; transform: translateY(-1px) !important;
+  }
+  #main-menu ul.menu > li:has(img) > a { background-color: transparent !important; box-shadow: none !important; padding: 4px !important; }
+  a.dt-menu-expand, .dt-menu-expand { display: none !important; width: 0 !important; height: 0 !important; opacity: 0 !important; pointer-events: none !important; }
+
+  /* Горна лента, малко лого, Facebook и качени бутони */
+  #bbar-wrapper { padding: 12px 0 !important; min-height: 52px !important; }
+  .sapfir-brand-box { display: inline-flex !important; align-items: center !important; gap: 12px !important; text-decoration: none !important; }
+  .sapfir-mini-logo { height: 36px !important; width: auto !important; background: #ffffff !important; padding: 3px 8px !important; border-radius: 8px !important; }
+  .sapfir-top-brand, #bbar-wrapper .dt-sc-one-half.first p, #bbar-wrapper .dt-sc-one-half.first {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    font-size: 24px !important; font-weight: 800 !important; letter-spacing: 2px !important;
+    text-transform: uppercase !important; color: #38bdf8 !important; margin: 0 !important; line-height: 1.2 !important;
+  }
+  .sapfir-fb-top {
+    display: inline-flex !important; align-items: center !important; gap: 6px !important;
+    margin-left: 18px !important; padding: 5px 14px !important; background-color: #1877f2 !important;
+    color: #ffffff !important; border-radius: 50px !important; font-size: 13px !important; font-weight: 700 !important; text-decoration: none !important;
+  }
+  .sapfir-fb-top:hover { background-color: #38bdf8 !important; color: #0f172a !important; }
+  #logo { display: none !important; }
+  #header { min-height: auto !important; padding: 8px 0 !important; }
+  #primary-menu { float: none !important; width: 100% !important; margin-top: 0 !important; display: flex !important; justify-content: center !important; }
+  #main-menu { margin: 0 auto !important; }
+
+  /* Светъл бяло-син футър */
+  footer, #footer, .footer, footer .footer-widgets-wrapper, #footer .footer-widgets-wrapper {
+    background: #f8fafc !important; background-color: #f8fafc !important; background-image: none !important;
+    color: #1e293b !important; border-top: 2px solid #bae6fd !important;
+  }
+  footer::before, #footer::before, .footer::before, footer::after, #footer::after, .footer::after {
+    background: transparent !important; background-color: transparent !important; display: none !important;
+  }
+  footer p, footer span, footer a, footer li, footer h3, footer h4, footer div,
+  #footer p, #footer span, #footer a, #footer li, #footer h3, #footer h4, #footer div { color: #1e293b !important; }
+  footer a:hover, #footer a:hover { color: #0284c7 !important; }
+  footer img[src*="logo"], #footer img[src*="logo"] { background-color: #0f172a !important; padding: 10px 18px !important; border-radius: 14px !important; }
+  footer .copyright, #footer .copyright, .copyright { background: #e0f2fe !important; background-color: #e0f2fe !important; color: #0f172a !important; border-top: 1px solid #bae6fd !important; }
+</style>
 </head>
+
+
 
 <body id="top">
 
@@ -401,10 +499,10 @@ $(document).ready(function(){
 
 <!-- **Logo - End** -->
 <div id="logo" class="  av-hover-grow">
-<a href="index.html" title="Sapphire Laser Bulgaria">
-<img class="normal_logo" src="source_files/logo_sapphire.png" alt="Sapphire Laser Bulgaria" title="Sapphire Laser Bulgaria" />
-<img class="retina_logo" src="source_files/footer-top-logo-sappihre2x.png" alt="Sapphire Laser Bulgaria"
-title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
+<a href="index.html" title="ÓPPHALO Laser Bulgaria">
+<img class="normal_logo" src="source_files/logo_sapphire.png" alt="ÓPPHALO Laser Bulgaria" title="ÓPPHALO Laser Bulgaria" />
+<img class="retina_logo" src="source_files/footer-top-logo-sappihre2x.png" alt="ÓPPHALO Laser Bulgaria"
+title="ÓPPHALO Laser Bulgaria" style="width:50px; height:50px;"/>
 </a>
 </div><!-- **Logo - End** -->
     
@@ -427,7 +525,7 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
 <a>КОЗМЕТИЧНА АПАРАТУРА</a>
 <ul class="sub-menu">
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-depth-1">
-<a href="product.html">Sapphire Ls-1200</a></li>
+<a href="product.html">ÓPPHALO Ls-1200</a></li>
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-depth-1">
 <a href="product13.html">Nexus 2000 Smart</a></li>
 <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-depth-1">
@@ -472,7 +570,7 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
     
          <!-- **Main** -->
         <div id="main"><!-- **Breadcrumb** --><section class="breadcrumb-section">	<div class="container"><div class="breadcrumb">				
-					<a href="index.html">Начало</a><span class="fa fa-angle-double-right">  </span><h6><a href="product.html">Sapphire Ls-1200.</a></h6><span class="fa fa-angle-double-right">  </span><h6>Накрайник</h6></div><!-- ** breadcrumb - End --><!-- **Searchform** -->
+					<a href="index.html">Начало</a><span class="fa fa-angle-double-right">  </span><h6><a href="product.html">ÓPPHALO Ls-1200.</a></h6><span class="fa fa-angle-double-right">  </span><h6>Накрайник</h6></div><!-- ** breadcrumb - End --><!-- **Searchform** -->
  
 </div></section><!-- **Breadcrumb** -->                                <!-- ** Container ** -->
                     <div class="container">
@@ -491,7 +589,7 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
 <li class="current_page_item"><a href="product3.html" title="Handpiece">Накрайник </a></li>
 <li class=""><a href="product4.html" title="Display and configuration">Дисплей и конфигурация </a></li>
 <li class=""><a href="product5.html" title="All skin types">Всички видове кожа </a></li>
-<li class=""><a href="product6.html" title="Sapphire LS-1200 Catalog">Sapphire LS-1200 Каталог </a></li></ul>            
+<li class=""><a href="product6.html" title="ÓPPHALO LS-1200 Catalog">ÓPPHALO LS-1200 Каталог </a></li></ul>            
             </div>    
         </div><!-- **Side Navigation End** -->
 
@@ -525,12 +623,12 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
 <footer id="footer" class="wow bounceInUp">
 <div class="footer-logo">
 <img class="normal_logo" src="source_files/footer-top-logo-sappihre.png" alt="Footer Logo" title="Footer Logo">
-<img class="retina_logo" src="source_files/footer-top-logo-sappihre2x" alt="Láser Sapphire" title="Láser Sapphire" style="width:100px;; height:100px;;"/>
+<img class="retina_logo" src="source_files/footer-top-logo-sappihre2x" alt="Láser ÓPPHALO" title="Láser ÓPPHALO" style="width:100px;; height:100px;;"/>
 </div>                      
 
 <div class="container"><div class='dt-sc-hr-invisible  '></div><div class="dt-sc-clear"></div><div class="ico-border"> <i class="ico-bg flower"></i> </div><div class='dt-sc-hr-invisible  '></div><div class="dt-sc-clear"></div>		<div class='column dt-sc-one-third first'><aside id="text-7" class="widget widget_text">			<div class="textwidget">
 
-<span style="color: #bbc7da;"><strong>Sapphire | Bulgaria</strong></span>
+<span style="color: #bbc7da;"><strong>ÓPPHALO | Bulgaria</strong></span>
 <br/>
 <a style="color: #bbc7da;" title="" href="mailto:office@sapfirlaser.com"> office@sapfirlaser.com</a></span>
 <br/>
@@ -578,10 +676,10 @@ title="Sapphire Laser Bulgaria" style="width:50px; height:50px;"/>
 </aside></div>
 
 <div class='column dt-sc-one-third '><aside id="text-6" class="widget widget_text">			<div class="textwidget"><p style="text-align: center;"> 
-<img class="alignnone size-full wp-image-7415" src="source_files/Certificados-de-Calidad-Laser-Sapphire-2.png" width="50" height="50" />  
-<img class="alignnone size-full wp-image-7417" src="source_files/Certificados-de-Calidad-Laser-Sapphire-4.png" width="50" height="50" />  
-<img class="alignnone size-full wp-image-7416" src="source_files/Certificados-de-Calidad-Laser-Sapphire-3.png" width="50" height="50" />  
-<img class="alignnone size-full wp-image-7414" src="source_files/Certificados-de-Calidad-Laser-Sapphire-1.png" width="50" height="50" /></p></div>
+<img class="alignnone size-full wp-image-7415" src="source_files/Certificados-de-Calidad-Laser-ÓPPHALO-2.png" width="50" height="50" />  
+<img class="alignnone size-full wp-image-7417" src="source_files/Certificados-de-Calidad-Laser-ÓPPHALO-4.png" width="50" height="50" />  
+<img class="alignnone size-full wp-image-7416" src="source_files/Certificados-de-Calidad-Laser-ÓPPHALO-3.png" width="50" height="50" />  
+<img class="alignnone size-full wp-image-7414" src="source_files/Certificados-de-Calidad-Laser-ÓPPHALO-1.png" width="50" height="50" /></p></div>
 		</aside></div></div>
 
        <div class="copyright gradient-bg"> 
