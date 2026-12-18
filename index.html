@@ -1112,36 +1112,134 @@ src="source_files/top.png"></span></a>
   #header #main-menu ul.sub-menu li a { color: #e0f2fe !important; padding: 8px !important; display: block !important; }
 }
 </style>
+<style>
+@media only screen and (max-width: 959px) {
+  html, body, .wrapper, .inner-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+  }
+  #bbar-wrapper, #header-wrapper, #header {
+    position: relative !important;
+    z-index: 9999 !important;
+    display: block !important;
+    width: 100% !important;
+    background: #0f172a !important;
+    height: auto !important;
+    min-height: auto !important;
+    padding: 6px 0 !important;
+  }
+  .sapfir-top-brand {
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+  }
+  #primary-menu, #main-menu {
+    display: block !important;
+    width: 100% !important;
+    float: none !important;
+  }
+  /* Скриваме старата иконка с чертички в средата, оставяме само чистата вдясно */
+  .dt-menu-toggle-icon {
+    display: none !important;
+  }
+  #dt-menu-toggle {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 92% !important;
+    margin: 6px auto !important;
+    background: #38bdf8 !important;
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    font-size: 16px !important;
+    padding: 12px 18px !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    box-sizing: border-box !important;
+  }
+  #dt-menu-toggle::after {
+    content: "☰";
+    font-size: 22px;
+    line-height: 1;
+  }
+  /* Скриваме менюто по подразбиране на телефон, показваме го вертикално при натискане */
+  #header #main-menu ul.menu,
+  #main-menu ul.menu {
+    display: none !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    padding: 8px 14px !important;
+    margin: 0 !important;
+    background: #0f172a !important;
+    box-sizing: border-box !important;
+  }
+  #header #main-menu ul.menu.mobile-open,
+  #main-menu ul.menu.mobile-open {
+    display: flex !important;
+  }
+  #header #main-menu ul.menu > li {
+    display: block !important;
+    width: 100% !important;
+    margin: 3px 0 !important;
+  }
+  #header #main-menu ul.menu > li > a,
+  #header #main-menu ul.menu > li.menu-item-has-children > a,
+  #header #main-menu ul.menu > li.current_page_item > a {
+    display: block !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    text-align: left !important;
+    padding: 11px 16px !important;
+    border-radius: 10px !important;
+    font-size: 14px !important;
+    color: #0369a1 !important;
+    background-color: #e0f2fe !important;
+  }
+  #header #main-menu ul.menu > li:has(img) {
+    display: inline-block !important;
+    width: auto !important;
+    margin-right: 8px !important;
+  }
+  #header #main-menu ul.sub-menu {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    background: #1e293b !important;
+    padding: 6px 0 6px 14px !important;
+    margin-top: 4px !important;
+    border-radius: 8px !important;
+    box-sizing: border-box !important;
+  }
+  #header #main-menu ul.sub-menu li a {
+    color: #e0f2fe !important;
+    padding: 8px 10px !important;
+    display: block !important;
+    font-size: 13px !important;
+  }
+  /* Слайдерът да стои точно в рамките на екрана */
+  #wowslider-container1, .slider-container, #slider {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    margin-top: 0 !important;
+  }
+}
+</style>
 <script>
 document.addEventListener("DOMContentLoaded", function() {
   var toggle = document.getElementById("dt-menu-toggle");
   var menu = document.querySelector("#header #main-menu ul.menu");
   if (toggle && menu) {
-    toggle.onclick = function(e) {
+    toggle.addEventListener("click", function(e) {
       e.preventDefault();
       e.stopPropagation();
       menu.classList.toggle("mobile-open");
-    };
+    }, true);
   }
 });
 </script>
-<style>
-@media only screen and (max-width: 959px) {
-  body, .wrapper, .inner-wrapper { overflow-x: hidden !important; }
-  #bbar-wrapper { position: relative !important; z-index: 10000 !important; display: block !important; background: #0f172a !important; padding: 8px 0 !important; }
-  #header-wrapper { position: relative !important; z-index: 10000 !important; display: block !important; background: #0f172a !important; margin-bottom: 0 !important; }
-  #header { position: relative !important; top: auto !important; left: auto !important; z-index: 10000 !important; display: block !important; background: #0f172a !important; padding: 8px 0 !important; }
-  #dt-menu-toggle {
-    display: flex !important; align-items: center !important; justify-content: space-between !important;
-    width: 92% !important; margin: 6px auto !important; background: #38bdf8 !important; color: #0f172a !important;
-    font-weight: 800 !important; font-size: 16px !important; padding: 12px 18px !important; border-radius: 10px !important;
-  }
-  #dt-menu-toggle::after { content: "☰"; font-size: 22px; line-height: 1; }
-  .slider-container, #slider, #wowslider-container1 {
-    position: relative !important; top: 0 !important; margin-top: 0 !important; z-index: 1 !important; clear: both !important;
-  }
-}
-</style>
 </body></html>
 
 
