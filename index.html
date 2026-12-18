@@ -1083,5 +1083,24 @@ document.addEventListener("DOMContentLoaded", function() {
   }
 });
 </script>
+<style>
+@media only screen and (max-width: 959px) {
+  body, .wrapper, .inner-wrapper { overflow-x: hidden !important; }
+  #bbar-wrapper { position: relative !important; z-index: 10000 !important; display: block !important; background: #0f172a !important; padding: 8px 0 !important; }
+  #header-wrapper { position: relative !important; z-index: 10000 !important; display: block !important; background: #0f172a !important; margin-bottom: 0 !important; }
+  #header { position: relative !important; top: auto !important; left: auto !important; z-index: 10000 !important; display: block !important; background: #0f172a !important; padding: 8px 0 !important; }
+  #dt-menu-toggle {
+    display: flex !important; align-items: center !important; justify-content: space-between !important;
+    width: 92% !important; margin: 6px auto !important; background: #38bdf8 !important; color: #0f172a !important;
+    font-weight: 800 !important; font-size: 16px !important; padding: 12px 18px !important; border-radius: 10px !important;
+  }
+  #dt-menu-toggle::after { content: "☰"; font-size: 22px; line-height: 1; }
+  .slider-container, #slider, #wowslider-container1 {
+    position: relative !important; top: 0 !important; margin-top: 0 !important; z-index: 1 !important; clear: both !important;
+  }
+}
+</style>
 </body></html>
+
+
 
