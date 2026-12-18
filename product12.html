@@ -1056,4 +1056,25 @@ document.addEventListener("DOMContentLoaded", function() {
   }
 });
 </script>
+<script>
+(function() {
+  function initMobileMenu() {
+    var toggle = document.getElementById("dt-menu-toggle");
+    var menu = document.querySelector("#header #main-menu ul.menu");
+    if (!toggle || !menu) return;
+    var newToggle = toggle.cloneNode(true);
+    toggle.parentNode.replaceChild(newToggle, toggle);
+    newToggle.addEventListener("click", function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      menu.classList.toggle("mobile-open");
+    });
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initMobileMenu);
+  } else {
+    initMobileMenu();
+  }
+})();
+</script>
 </html>
