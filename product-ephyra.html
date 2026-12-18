@@ -119,6 +119,37 @@
   .tech-box li { padding: 6px 0; border-bottom: 1px solid #e0f2fe; font-size: 15px; }
   .tech-box li:last-child { border-bottom: none; }
 </style>
+<style>
+  @media only screen and (max-width: 959px) {
+    #bbar-wrapper .dt-sc-one-half.first p { font-size: 16px !important; letter-spacing: 1px !important; text-align: center !important; }
+    #bbar-wrapper .dt-sc-one-half.alignright { text-align: center !important; margin-top: 4px !important; }
+    #header { display: block !important; visibility: visible !important; padding: 10px 0 !important; background: #0f172a !important; }
+    #primary-menu { display: block !important; width: 100% !important; }
+    #main-menu { width: 100% !important; text-align: center !important; }
+    #dt-menu-toggle {
+      display: block !important; width: 92% !important; margin: 0 auto !important;
+      background-color: #38bdf8 !important; color: #0f172a !important; font-weight: 800 !important;
+      font-size: 16px !important; padding: 12px 16px !important; border-radius: 10px !important; cursor: pointer !important;
+    }
+    #header #main-menu ul.menu {
+      flex-direction: column !important; align-items: stretch !important; gap: 6px !important;
+      padding: 10px 15px !important; background: #0f172a !important;
+    }
+    #header #main-menu ul.menu > li { width: 100% !important; text-align: left !important; }
+    #header #main-menu ul.menu > li > a {
+      display: block !important; width: 100% !important; box-sizing: border-box !important;
+      border-radius: 10px !important; padding: 10px 14px !important; font-size: 14px !important;
+    }
+    #header #main-menu ul.menu > li:has(img) { display: inline-block !important; width: auto !important; }
+    #header #main-menu ul.sub-menu {
+      position: static !important; display: block !important; width: 100% !important;
+      box-shadow: none !important; background: #1e293b !important; padding-left: 15px !important; margin-top: 4px !important;
+    }
+    #header #main-menu ul.sub-menu li a { color: #e0f2fe !important; padding: 8px 10px !important; display: block !important; }
+    a.dt-menu-expand, .dt-menu-expand { display: inline-block !important; width: auto !important; height: auto !important; opacity: 1 !important; pointer-events: auto !important; color: #0369a1 !important; }
+  }
+</style>
+
 </head>
 
 <body id="top">
