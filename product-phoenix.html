@@ -297,4 +297,33 @@
   }
 }
 </style>
-</body></html>
+</body><style>
+@media only screen and (max-width: 959px) {
+  #bbar-wrapper, #header-wrapper, #header { display: block !important; visibility: visible !important; opacity: 1 !important; position: relative !important; z-index: 9999 !important; background: #0f172a !important; height: auto !important; min-height: auto !important; }
+  #primary-menu, #main-menu { display: block !important; width: 100% !important; float: none !important; }
+  #dt-menu-toggle { display: block !important; visibility: visible !important; width: 92% !important; margin: 8px auto !important; background: #38bdf8 !important; color: #0f172a !important; font-weight: 800 !important; font-size: 16px !important; padding: 12px !important; border-radius: 10px !important; text-align: center !important; cursor: pointer !important; }
+  #header #main-menu ul.menu { display: none !important; flex-direction: column !important; width: 100% !important; padding: 10px !important; background: #0f172a !important; }
+  #header #main-menu ul.menu.mobile-open { display: flex !important; }
+  #header #main-menu ul.menu > li { width: 100% !important; display: block !important; }
+  #header #main-menu ul.menu > li > a,
+  #header #main-menu ul.menu > li.menu-item-has-children > a,
+  #header #main-menu ul.menu > li.current_page_item > a { display: block !important; width: 100% !important; text-align: left !important; padding: 10px 14px !important; border-radius: 8px !important; color: #0369a1 !important; background-color: #e0f2fe !important; }
+  #header #main-menu ul.sub-menu { display: block !important; position: static !important; background: #1e293b !important; padding-left: 15px !important; }
+  #header #main-menu ul.sub-menu li a { color: #e0f2fe !important; padding: 8px !important; display: block !important; }
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var toggle = document.getElementById("dt-menu-toggle");
+  var menu = document.querySelector("#header #main-menu ul.menu");
+  if (toggle && menu) {
+    toggle.onclick = function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      menu.classList.toggle("mobile-open");
+    };
+  }
+});
+</script>
+</html>
+
